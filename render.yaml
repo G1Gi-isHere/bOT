@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: aternosbot
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DISCORD_BOT_TOKEN
+        sync: false
+      - key: AUTO_CONNECT
+        value: "true"
+      - key: NODE_VERSION
+        value: "20"

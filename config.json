@@ -1,0 +1,22 @@
+{
+        "client": {
+                "enabled": true,
+                "host": "vinlandsaga-tZFR.aternos.me",
+                "port": 25565,
+                "username": "EraIstrefi",
+                "version": "1.21.1"
+        },
+        "discord": {
+                "chatChannelId": "1509103766383624222",
+                "statusChannelId": "1509104979280134144",
+                "adminRoleId": "",
+                "alertRoleId": ""
+        },
+        "! DO NOT EDIT BELOW !": "ONLY IF YOU KNOW WHAT YOU ARE DOING",
+        "logLevel": ["error", "log", "debug"],
+        "action": {
+                "commands": ["forward", "back", "left", "right", "jump"],
+                "holdDuration": 5000,
+                "retryDelay": 15000
+        }
+}
